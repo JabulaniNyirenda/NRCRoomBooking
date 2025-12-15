@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_dashboard"
+        android:icon="@drawable/ic_dashboard"
+        android:title="Dashboard" />
+
+    <item
+        android:id="@+id/nav_rooms"
+        android:icon="@drawable/ic_room"
+        android:title="Rooms" />
+
+    <item
+        android:id="@+id/nav_new_booking"
+        android:icon="@drawable/ic_add_booking"
+        android:title="New Booking" />
+
+    <item
+        android:id="@+id/nav_bookings"
+        android:icon="@drawable/ic_booking"
+        android:title="My Bookings" />
+</menu>
